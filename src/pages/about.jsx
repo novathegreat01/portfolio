@@ -14,7 +14,7 @@ function About() {
                     <p className="p-4 text-center text-lg font-bold text-gray-700 md:text-left">I enjoy turning ideas into digital products, solving real world problems, and writing clean codes that delivers a great experience for users.</p>
                 </section>
 
-                <aside className="rounded-3xl my-3 border border-black p-5 sm:p-6">
+                <aside className="rounded-3xl my-3 border border-black p-5 sm:p-6 mx-auto">
                     <h2 className="text-2xl font-bold">Quick profile</h2>
                     <dl className="mt-4 grid gap-4">
                         <div className="flex items-start gap-3">
