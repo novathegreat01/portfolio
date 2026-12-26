@@ -16,7 +16,7 @@ function Navbar(){
     }
     return(
         <>
-            <nav className="sticky top-0 z-50 m-4 flex items-center justify-between  bg-white border border-black p-2 px-6 rounded-full shadow shadow-md shadow-black">
+            <nav className="sticky top-4 z-50 m-5 flex items-center justify-between  bg-white border border-black p-2 px-6 rounded-full shadow shadow-md shadow-black">
                 <h2 className="text-black font-bold text-2xl ">IDEHEN JEFFERSON</h2>
                 <ul className="hidden md:hidden lg:flex lg:items-center lg:justify-between lg:gap-6 lg:p-4 ">
                     <li ><NavLink to="/" className={({isActive})=>isActive ? "bg-black text-white font-bold text-xl px-3 py-2 rounded-xl ":"font-bold text-xl text-black px-3 py-2 hover:text-2xl"}>Home</NavLink></li>
