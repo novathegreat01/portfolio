@@ -52,7 +52,7 @@ function Services() {
             Services
           </h1>
           <p className="mx-auto mt-3 max-w-2xl text-lg text-gray-700">
-            I build responsive web experiences, reliable backend services, and
+            I build responsive websites and webaapps, reliable backend services, and
             practical database solutions.
           </p>
         </header>
