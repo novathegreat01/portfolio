@@ -8,13 +8,13 @@ function About() {
             <Navbar />
             <main className="mx-auto grid w-full max-w-6xl flex-1 content-center gap-8 px-4 py-8 md:grid-cols-2 md:gap-10 md:px-8">
                 <section className="space-y-2">
-                    <h1 className="mt-3 text-center text-3xl font-bold md:text-left">About me</h1>
-                    <p className="my-2 p-4 text-center text-lg font-bold text-gray-700 md:text-left">I am Idehen Jefferson (NOVA THE GREAT), a Computer Science student at the University of Benin and a Full-Stack Developer passionate about fostering growth and innovation.</p>
+                    <h1 className="mt-3 text-center text-3xl font-bold md:text-left mx-2">About me</h1>
+                    <p className="my-2 p-4 text-left text-lg font-bold text-gray-700 md:text-left">I am Idehen Jefferson (NOVA THE GREAT), a Computer Science student at the University of Benin and a Full-Stack Developer passionate about fostering growth and innovation.</p>
 
-                    <p className="p-4 text-center text-lg font-bold text-gray-700 md:text-left">I enjoy turning ideas into digital products, solving real world problems, and writing clean codes that delivers a great experience for users.</p>
+                    <p className="p-4 text-left  text-lg font-bold text-gray-700 md:text-left">I enjoy turning ideas into digital products, solving real world problems, and writing clean codes that delivers a great experience for users.</p>
                 </section>
 
-                <aside className="rounded-3xl my-3 border border-black p-5 sm:p-6 mx-auto">
+                <aside className="rounded-3xl my-3 border border-gray-300 shadow shadow-md shadow-gray-300 p-5 sm:p-6 mx-auto">
                     <h2 className="text-2xl font-bold">Quick profile</h2>
                     <dl className="mt-4 grid gap-4">
                         <div className="flex items-start gap-3">

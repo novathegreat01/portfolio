@@ -12,7 +12,7 @@ function Home() {
         <img
           src={nova}
           alt="Nova"
-          className="my-4 h-50 w-50 rounded-full border-2 border-black shadow-md shadow-black md:my-2 md:h-[clamp(10rem,min(26vw,28vh),15rem)] md:w-[clamp(10rem,min(26vw,28vh),15rem)] lg:order-2 lg:my-0 lg:h-100 lg:w-100"
+          className="my-4 h-50 w-50 rounded-full border-2 border-gray-300 shadow-md shadow-gray-300 md:my-2 md:h-[clamp(10rem,min(26vw,28vh),15rem)] md:w-[clamp(10rem,min(26vw,28vh),15rem)] lg:order-2 lg:my-0 lg:h-100 lg:w-100"
         />
         <div className="flex w-full max-w-2xl flex-col items-center lg:order-1 lg:items-start">
           <h1 className="m-2 text-center text-3xl font-bold text-black md:m-2 md:text-3xl lg:text-left lg:text-6xl">
