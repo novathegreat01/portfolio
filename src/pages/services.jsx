@@ -3,12 +3,15 @@ import Footer from "../components/footer";
 import { FaDatabase, FaLaptopCode, FaServer } from "react-icons/fa";
 import {
   SiExpress,
+  SiGit,
+  SiGithub,
   SiMongodb,
   SiNodedotjs,
   SiPostgresql,
   SiPython,
   SiReact,
   SiTailwindcss,
+  SiTypescript,
 } from "react-icons/si";
 
 const services = [
@@ -21,7 +24,7 @@ const services = [
   {
     title: "Backend & APIs",
     description:
-      "Server-side features and API development with Node.js/Express.",
+      "Server side features and API development with Node.js/Express.",
     Icon: FaServer,
   },
   {
@@ -34,12 +37,15 @@ const services = [
 
 const technologies = [
   { name: "React", Icon: SiReact, color: "text-[#61DAFB]" },
+  { name: "TypeScript", Icon: SiTypescript, color: "text-[#3178C6]" },
   { name: "Tailwind CSS", Icon: SiTailwindcss, color: "text-[#06B6D4]" },
   { name: "Node.js", Icon: SiNodedotjs, color: "text-[#5FA04E]" },
   { name: "Express", Icon: SiExpress, color: "text-black" },
   { name: "PostgreSQL", Icon: SiPostgresql, color: "text-[#4169E1]" },
   { name: "MongoDB", Icon: SiMongodb, color: "text-[#47A248]" },
   { name: "Python", Icon: SiPython, color: "text-[#3776AB]" },
+  { name: "Git", Icon: SiGit, color: "text-[#F05032]" },
+  { name: "GitHub", Icon: SiGithub, color: "text-gray-900" },
 ];
 
 function Services() {
@@ -52,7 +58,7 @@ function Services() {
             Services
           </h1>
           <p className="mx-auto mt-3 max-w-2xl text-lg text-gray-700">
-            I build responsive websites and webapps, reliable backend services, and
+            I build responsive websites and web applications, reliable backend services and
             practical database solutions.
           </p>
         </header>
